@@ -1,4 +1,4 @@
-# AJANTA Public Website (separated)
+# AJANTA Public Website 
 
 This package contains the public-facing website source and its visual assets only.
 
@@ -32,3 +32,5 @@ The public page currently calls `/api/public`, `/api/request`, `/api/review`, `/
 The original private server/API was intentionally excluded from this public-only package. Therefore product data, enquiry submission, reviews, support tickets and assistant requests require a separately deployed, security-reviewed **public-only API** before those functions will work online. Do not expose the original admin API or any service-role credentials in browser code.
 
 This package has not been built or browser-tested in this environment. Run `npm install` and `npm run build` before deployment.
+Website deployment
+AJANTA GLASS WEBSITE
